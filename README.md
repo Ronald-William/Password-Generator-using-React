@@ -1,12 +1,56 @@
-# React + Vite
+React Password Generator 🔑
+A simple, user-friendly password generator built with React. This tool allows you to create strong, customizable passwords with a single click.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Features
+Adjustable Length: Easily change the password length using a slider.
 
-Currently, two official plugins are available:
+Include Numbers: Toggle to include numerical digits in your password.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Include Special Characters: Toggle to include special characters for enhanced security.
 
-## Expanding the ESLint configuration
+One-Click Copy: Copy the generated password to your clipboard with a single click.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Responsive Design: The app is designed to work seamlessly on both desktop and mobile devices.
+
+Technologies Used
+React: The core library used for building the user interface.
+
+Tailwind CSS: A utility-first CSS framework for styling components.
+
+Vite: A fast and lightweight build tool for modern web projects.
+
+Getting Started
+Follow these steps to get a copy of the project up and running on your local machine.
+
+Prerequisites
+You need to have Node.js installed on your system.
+
+Installation
+Clone the repository:
+"git clone <your-repo-url>"
+
+Navigate to the project directory:
+"cd <project-directory>"
+
+Install the dependencies:
+"npm install"
+
+Start the development server:
+"npm run dev"
+
+Open your browser and navigate to the URL provided in the terminal (usually http://localhost:5173).
+
+Usage
+Use the range slider to set the desired password length.
+
+Check the "Numbers" and "Character" boxes to include numbers and special characters.
+
+The password will automatically generate in the text field.
+
+Click the "copy" button to copy the password to your clipboard.
+
+Contributing
+If you'd like to contribute, please fork the repository and create a new branch for your feature or bug fix.
+
+License
+This project is licensed under the MIT License - see the LICENSE file for details.
