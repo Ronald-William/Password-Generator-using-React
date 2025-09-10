@@ -1,56 +1,51 @@
-React Password Generator 🔑
-A simple, user-friendly password generator built with React. This tool allows you to create strong, customizable passwords with a single click.
+# React Password Generator 🔑
 
-Features
-Adjustable Length: Easily change the password length using a slider.
+A simple, user-friendly password generator built with **React**. This tool helps you create strong, customizable passwords with a single click.
 
-Include Numbers: Toggle to include numerical digits in your password.
+---
 
-Include Special Characters: Toggle to include special characters for enhanced security.
+## ✨ Features
 
-One-Click Copy: Copy the generated password to your clipboard with a single click.
+- **Adjustable Length** – Change the password length easily using a slider.  
+- **Include Numbers** – Toggle to add numerical digits.  
+- **Include Special Characters** – Toggle to add special characters for enhanced security.  
+- **One-Click Copy** – Instantly copy the generated password to your clipboard.  
+- **Responsive Design** – Works seamlessly on both desktop and mobile devices.  
 
-Responsive Design: The app is designed to work seamlessly on both desktop and mobile devices.
+---
 
-Technologies Used
-React: The core library used for building the user interface.
+## 🛠️ Technologies Used
 
-Tailwind CSS: A utility-first CSS framework for styling components.
+- [React](https://react.dev/) – UI library for building components  
+- [Tailwind CSS](https://tailwindcss.com/) – Utility-first CSS framework  
+- [Vite](https://vitejs.dev/) – Fast, modern build tool  
 
-Vite: A fast and lightweight build tool for modern web projects.
+---
 
-Getting Started
-Follow these steps to get a copy of the project up and running on your local machine.
+## 🚀 Getting Started
 
-Prerequisites
-You need to have Node.js installed on your system.
+Follow these steps to set up the project locally:
 
-Installation
-Clone the repository:
-"git clone <your-repo-url>"
+### ✅ Prerequisites
+- Install [Node.js](https://nodejs.org/)
 
-Navigate to the project directory:
-"cd <project-directory>"
+### 📥 Installation
+```bash
+# Clone the repository
+git clone <your-repo-url>
 
-Install the dependencies:
-"npm install"
+# Navigate to project folder
+cd <project-directory>
+```
+💡 Usage
 
-Start the development server:
-"npm run dev"
+Use the slider to select the desired password length.
 
-Open your browser and navigate to the URL provided in the terminal (usually http://localhost:5173).
+Check the "Numbers" and "Characters" boxes to include digits or special characters.
 
-Usage
-Use the range slider to set the desired password length.
+A new password will be generated automatically.
 
-Check the "Numbers" and "Character" boxes to include numbers and special characters.
+Click "Copy" to copy it to your clipboard
 
-The password will automatically generate in the text field.
-
-Click the "copy" button to copy the password to your clipboard.
-
-Contributing
-If you'd like to contribute, please fork the repository and create a new branch for your feature or bug fix.
-
-License
-This project is licensed under the MIT License - see the LICENSE file for details.
+# Install dependencies
+npm install
